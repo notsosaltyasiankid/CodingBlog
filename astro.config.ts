@@ -21,6 +21,10 @@ import config from "./astro-paper.config";
 
 export default defineConfig({
   site: config.site.url,
+  // The blog is served under /blog (e.g. alexbons.com/blog proxies to this site).
+  base: "/blog",
+  // Emit files under dist/blog so the published folder mirrors the /blog URLs.
+  outDir: "./dist/blog",
   integrations: [
     mdx(),
     sitemap({
