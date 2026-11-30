@@ -2,3 +2,14 @@
   # Use a pinned pnpm through npx so the build works whether or not pnpm is on PATH.
   command = "npx -y pnpm@10.30.3 install --frozen-lockfile && npx -y pnpm@10.30.3 run build"
   publish = "dist"
+
+# The blog lives under /blog (see `base` in astro.config.ts).
+[[redirects]]
+  from = "/"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/*"
+  to = "/blog/404.html"
+  status = 404
