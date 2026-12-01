@@ -22,7 +22,7 @@ export default defineAstroPaperConfig({
     dynamicOgImage: true,
     showArchives: true,
     showBackButton: true,
-    search: "pagefind",
+    search: false,
   },
   socials: [
     { name: "github",   url: "https://github.com/notsosaltyasiankid" },
