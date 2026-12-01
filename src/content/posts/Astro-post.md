@@ -6,6 +6,10 @@ slug: my-experience-with-astro
 featured: false
 draft: false
 description: My experience learning Astro, how I started using it, and how the framework is helping me develop my skills as a Software Developer.
+tags:
+  - VPRO
+  - Framework
+  - Dev
 ---
 ## What is Astro?
 

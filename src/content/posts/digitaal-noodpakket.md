@@ -6,6 +6,10 @@ slug: digitaal-noodpakket-project
 featured: false
 draft: false
 description: A project about having a emergency kit for the online space
+tags:
+  - VPRO
+  - Dev
+  - Project
 ---
 ## what is digitaal noodpakket? 
 
