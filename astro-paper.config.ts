@@ -4,12 +4,12 @@ export default defineAstroPaperConfig({
   site: {
     url: "https://alexbons.com/",
     title: "Blogging with Alex",
-    description: "A minimal, responsive and SEO-friendly Astro blog theme.",
-    author: "Sat Naing",
+    description: "Some blogs I wrote so you can see what is going on because why not? :p",
+    author: "Alex Bons",
     profile: "https://alexbons.com",
-    ogImage: "default-og.jpg",
+    ogImage: "mural.jpg",
     lang: "en",
-    timezone: "Asia/Bangkok",
+    timezone: "Europe/Amsterdam",
     dir: "ltr",
   },
   posts: {
@@ -26,7 +26,7 @@ export default defineAstroPaperConfig({
   },
   socials: [
     { name: "github",   url: "https://github.com/notsosaltyasiankid" },
-    { name: "bluesky",        url: "https://bsky.app/profile/a-w-y-s.bsky.social" },
+    { name: "bluesky",  url: "https://bsky.app/profile/a-w-y-s.bsky.social" },
     { name: "linkedin", url: "https://www.linkedin.com/in/alex-bons-392548365/" },
     { name: "mail",     url: "mailto:alexwillembons@gmail.com" },
   ],
