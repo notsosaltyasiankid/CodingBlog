@@ -10,7 +10,7 @@ But who am I? My name is Alex, and as of right now I want to figure out what kin
 I would still consider myself a junior developer because I'm studying software development at Media College in Amsterdam. While doing my internship at VPRO, I'm also writing blogs as a learning objective I have chosen. After my internship I also hope to keep on writing blogs and to keep you readers updated on my life. 
 
 
-![Astro Paper](@/assets/images/Alex-dierentuin.jpg)
+![Astro Paper](@/assets/images/Alex-dierentuin.JPG)
 
 My hobby consists of gaming, bouldering, working out, coding, and just wandering around going to random places so I can get my steps in for the day. At a young age I was always at home, just on my computer, but I've recently been going out a lot and tried to do all kinds of new things, which led me to discover that I really am a curious person when it comes to new things!
 
