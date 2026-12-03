@@ -14,9 +14,11 @@ For now, I'm starting with a blog template so I can learn more about how Astro's
 
 For inspiration, I've linked a couple of blogs below that I personally like. I'd like to use them as a reference for the overall style and then add my own personal touch:
 
-https://benjineer.vercel.app/blogs/intellichat
+https://ohhelloana.blog/website/
 
 https://rogierderuijter.com/#/blog
+
+https://www.joshwcomeau.com
 
 ## 💻 Tech Stack
 
